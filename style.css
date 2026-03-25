@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.deals-container {
+  max-width: 1140px;
+  margin: auto;
+}
+.deals-contant {
+  text-align: center;
+}
+.card-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.card {
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  border-radius: 14px;
+  font-weight: bold;
+  font-size: 20px;
+  transition: transform 1s;
+}
+
+.card:hover {
+  transform: scale(1.09);
+}
+
+/* .card span:hover {
+  transform: scale(1.09);
+}
+.card p:hover {
+  transform: scale(1.09);
+} */
+.card span {
+  text-decoration: underline;
+}
+
+.bloom {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(/deal-bloom.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  object-fit: cover;
+}
+.ana {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/deal-ana.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  object-fit: cover;
+}
+.zabo {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/deal-zabo.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  object-fit: cover;
+  height: 100%;
+  grid-column: 2/3;
+  grid-row: 1/3;
+}
